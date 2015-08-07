@@ -3,7 +3,7 @@
 |Name|Request|Inputs|Result|
 |---|---|---|---|
 |abs|[Req](https://github.com/karolyiar/IlwisJavaExtension/blob/master/misc/wiki/Execute_abs_req.xml)|[In](https://drive.google.com/open?id=0B0bWmJJYoWIpckcxTEJOTnpqYzg)|[Out](https://drive.google.com/open?id=0B0bWmJJYoWIpZ1F5S2NiMUZlbFE)|
-|adaptivebilateralfilter|[Req](https://github.com/karolyiar/IlwisJavaExtension/blob/master/misc/wiki/Execute_cos_req.xml)|[In](https://drive.google.com/open?id=0B0bWmJJYoWIpckcxTEJOTnpqYzg)|[Out](https://drive.google.com/open?id=0B0bWmJJYoWIpcm1uR1I1eTVRc2M)|
+|adaptivebilateralfilter|[Req](https://github.com/karolyiar/IlwisJavaExtension/blob/master/misc/wiki/Execute_adaptivebilateralfilter_req.xml)|[In](https://drive.google.com/open?id=0B0bWmJJYoWIpckcxTEJOTnpqYzg)|[Out](https://drive.google.com/open?id=0B0bWmJJYoWIpcm1uR1I1eTVRc2M)|
 |bilateralfilter|[Req](https://github.com/karolyiar/IlwisJavaExtension/blob/master/misc/wiki/Execute_bilateralfilter_req.xml)|[In](https://drive.google.com/open?id=0B0bWmJJYoWIpckcxTEJOTnpqYzg)|[Out](https://drive.google.com/open?id=0B0bWmJJYoWIpakhESVVIWDhsRGM)|
 |-cos|[Req](https://github.com/karolyiar/IlwisJavaExtension/blob/master/misc/wiki/Execute_cos_req.xml)|[In](https://drive.google.com/open?id=0B0bWmJJYoWIpckcxTEJOTnpqYzg)|[Out](https://drive.google.com/open?id=0B0bWmJJYoWIpZ1F5S2NiMUZlbFE)|
 |gaussianblurfilter|[Req](https://github.com/karolyiar/IlwisJavaExtension/blob/master/misc/wiki/Execute_sin_req.xml)|[In](https://drive.google.com/open?id=0B0bWmJJYoWIpckcxTEJOTnpqYzg)|[Out](https://drive.google.com/open?id=0B0bWmJJYoWIpSjBFd21GRzhtdXc)|
